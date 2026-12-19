@@ -1,0 +1,5 @@
+{
+ "chosen_lookback_days": 21,
+ "rule": "highest net Sharpe at 2 bp, 1973-2019",
+ "cost_bp": 2
+}
